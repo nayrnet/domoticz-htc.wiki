@@ -4,4 +4,4 @@ A little bit of sparse information is stored here, however if you still need ass
 
 http://www.domoticz.com/forum/viewtopic.php?f=38&t=10177
 
-Valid Bugs and Pull Requests Welcomed! Features, considered.
+Valid Bugs and Pull Requests via GitHub are Welcomed! Features, considered.
